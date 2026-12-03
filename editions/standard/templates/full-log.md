@@ -1,6 +1,6 @@
 # Full Log
 | # | Original ID | Original title | Asset | Disposition | Technically valid? | Scope / eligibility | Severity / CVSS | Evidence ref | Reason / Canonical ID |
-|---|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|
 
 # Valid Only
 Copy only eligible and independently verified Valid rows meeting the severity floor. Preserve original title and ID. Low/Info are retained in Full Log, not here by default.

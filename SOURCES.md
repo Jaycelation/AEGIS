@@ -1,6 +1,6 @@
 # Source and adaptation notes | 2026-12-03
 
-AEGIS V2 Defense / Standard: local baseline supplied in the prior conversation. V3 retains the manager/worker contract, offline permissions and the original 13 roles. New material is an independently written adaptation; no original upstream hunting prompts or private helpers are redistributed or executed.
+Pre-release AEGIS Defense / Standard (internal draft V2): local baseline supplied in the prior conversation. V1.0 retains the manager/worker contract, offline permissions and the original 13 roles. New material is an independently written adaptation; no original upstream hunting prompts or private helpers are redistributed or executed.
 
 ## mdpsec/bug-bounty-hunting-prompts (MIT; original repository)
 - https://github.com/mdpsec/bug-bounty-hunting-prompts

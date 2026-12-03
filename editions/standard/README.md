@@ -1,4 +1,4 @@
-# AEGIS V3.0 — STANDARD Edition
+# AEGIS V1.0 — STANDARD Edition
 One Manager + 15 read-only specialist workers. W1–W6 plus W7 combined route. This edition is pinned to claude-opus-5, claude-sonnet-5. Identical offline review rules and safeguards across editions; choose before a case, never switch to evade a refusal.
 
 ## Start

@@ -1,12 +1,12 @@
-# AEGIS V3.0 | Multi-Agent Security Research Framework
+# AEGIS V1.0 | Multi-Agent Security Research Framework
 
-Một bộ phát hành, hai workspace độc lập cho Claude Code. Một Security Manager đứng đầu mỗi case, điều phối các worker chuyên môn và giữ ledger. V3 kết hợp AEGIS V2 với các nguyên tắc evidence-first, phase handoff và pre-submission review từ hai repo mdpsec (xem SOURCES.md).
+Một bộ phát hành, hai workspace độc lập cho Claude Code. Một Security Manager đứng đầu mỗi case, điều phối các worker chuyên môn và giữ ledger. V1.0 kết hợp bản AEGIS tiền phát hành (bản nháp nội bộ V2) với các nguyên tắc evidence-first, phase handoff và pre-submission review từ hai repo mdpsec (xem SOURCES.md).
 
 ## Bắt đầu trên Windows PowerShell
-Giải nén ZIP vào thư mục riêng. Chọn **một** edition ngay từ đầu, tùy quyền model hợp lệ và ngân sách. Không dùng edition còn lại như fallback khi một task bị từ chối.
+Clone repo hoặc giải nén ZIP vào thư mục riêng. Chọn **một** edition ngay từ đầu, tùy quyền model hợp lệ và ngân sách. Không dùng edition còn lại như fallback khi một task bị từ chối.
 
 ```powershell
-cd .\AEGIS-v3\editions\defense
+cd .\AEGIS\editions\defense
 claude --version
 Copy-Item inputs/scope.template.md inputs/scope.md
 Copy-Item inputs/review-policy.template.md inputs/review-policy.md
@@ -14,7 +14,7 @@ Copy-Item inputs/review-policy.template.md inputs/review-policy.md
 claude --agent security-manager --effort xhigh
 ```
 
-Hoặc chọn `editions/standard` thay cho `editions/defense`. Nếu terminal đã ở thư mục AEGIS-v3, dùng `cd .\editions\defense`. Claude Code >= 2.1.292 để hỗ trợ effort theo từng lần gọi worker; kiểm tra `/agents`, `/tasks` và model thực tế. Đọc README của edition. Không trộn `.claude/agents/` của hai bản. Không bật chế độ bỏ qua quyền. Không dùng gateway không được phê duyệt cho tài liệu riêng tư.
+Hoặc chọn `editions/standard` thay cho `editions/defense`. Nếu terminal đã ở thư mục gốc AEGIS, dùng `cd .\editions\defense`. Claude Code >= 2.1.292 để hỗ trợ effort theo từng lần gọi worker; kiểm tra `/agents`, `/tasks` và model thực tế. Đọc README của edition. Không trộn `.claude/agents/` của hai bản. Không bật chế độ bỏ qua quyền. Không dùng gateway không được phê duyệt cho tài liệu riêng tư.
 
 ## Các chế độ
 - FAST: xử lý nhiều report ngắn, không bỏ quality gates.
