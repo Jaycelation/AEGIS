@@ -1,0 +1,17 @@
+# Case scope
+- Case ID:
+- Owner / authorization basis:
+- Program / local lab / repository:
+- Scope source and date:
+- Included local artifact paths:
+- Excluded assets and paths:
+- Full current program brief path (required for W6):
+- Applicable rule excerpts and source references:
+- Allowed activity: offline review of supplied authorized artifacts only
+- Data handling and redaction requirements:
+- Stop conditions:
+- Severity floor: Medium (change explicitly if needed)
+- Workflows requested:
+- Mode: BALANCED (FAST / BALANCED / DEEP)
+- Dispatch budget: mode default in EFFORT.md, or explicit user limit
+- Default concurrency: 3; deep review: 2

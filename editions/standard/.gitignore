@@ -1,0 +1,10 @@
+inputs/*
+!inputs/README.md
+!inputs/scope.template.md
+!inputs/review-policy.template.md
+output/*
+!output/README.md
+.env
+.env.*
+.claude/settings.local.json
+__pycache__/

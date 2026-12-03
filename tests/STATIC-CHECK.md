@@ -1,0 +1,3 @@
+# Build verification
+PASS: parsed all 32 YAML frontmatters using PyYAML during build; verified exact role parity, pinned model sets, effort values, tool allowlists, JSON settings, 7 workflow docs and matching shared contracts/templates. PASS: local structural package preflight accepted the two sanitized synthetic fixture files and returned hashes. No live Claude Code run, API/gateway access, automated content safety verification, or actual security assessment performed. Runtime/manual smoke tests remain in ACCEPTANCE.md.
+PASS: negative synthetic checks rejected a missing brief, a likely-secret filename, and a linked file. These checks were run in the build container, not Windows.

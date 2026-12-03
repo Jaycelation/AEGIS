@@ -1,0 +1,2 @@
+# Upstream reference map
+This workspace adapts only defensive review principles. Public sources: https://github.com/mdpsec/bug-bounty-hunting-prompts and https://github.com/mdpsec/should-i-submit. See contracts/phases.md for phase mapping and contracts/submission.md for offline verdict differences. Original prompts not included or executed. Full release attribution is in the release root SOURCES.md (../../SOURCES.md relative to the edition root); if using this edition alone, retain a copy of that file.
